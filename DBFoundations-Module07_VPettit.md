@@ -1,4 +1,7 @@
-Welcome to the UWClass_SQL wiki!
+IT FDN 130 A Wi 22: Foundations Of Databases & SQL Programming
+Valerie Pettit
+3/18/2022
+https://github.com/val2pet/UWClass_SQL/tree/DBFoundations-Module07
 
 Assignment 07 – Functions: using SQL User Defined Functions; and the differences and between Scalar, Inline, and Multi-Statement Functions.
 .
